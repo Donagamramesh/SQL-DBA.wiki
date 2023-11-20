@@ -12,8 +12,5 @@ SQL index page
 10)Always on
 11)Clustering
 12)Performance tuning
-13)
-[SQL server installaion cluster.docx](https://github.com/Donagamramesh/SQL-DBA/files/13406194/SQL.server.installaion.cluster.docx)
-[Cluster Documents.docx](https://github.com/Donagamramesh/SQL-DBA/files/13406197/Cluster.Documents.docx)
-[Clustering Documentation.docx](https://github.com/Donagamramesh/SQL-DBA/files/13406199/Clustering.Documentation.docx)
+
 
